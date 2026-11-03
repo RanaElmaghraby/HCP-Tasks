@@ -15,3 +15,9 @@ Comparing execution time between row-by-row (`row.c`) and column-by-column (`col
 ## Task 3: Loop Unrolling Technique
 A report discussing the loop unrolling technique, its impact on execution performance, and Instruction-Level Parallelism (ILP).
 **Report:** `Task3_Loop Unrolling.pdf`
+
+## Task 4: Ring Communication
+Organized in a closed circular pipeline
+**Report:** `Task4_Ring_v1_v2`
+
+## The file All_about_Section5 contains all the MPI codes, covering everything from the basics up to Ring Communication
