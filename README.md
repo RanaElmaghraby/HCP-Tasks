@@ -2,22 +2,45 @@
 
 This repository contains practical tasks for the HPC course.
 
-## Task 1: CPU Cache Levels & Policies
+## The file `All Sections About MPI` includes all practical examples and task codes:
+
+**1.✅** Test 1 – Print Message
+
+**2.✅** Point-to-Point Communication
+
+**3.✅** Ping Pong – 3 Versions
+
+**4.✅** Ring Communication – 2 Versions
+
+**5.✅** One Sender, Four Receivers
+
+**6.✅** Broadcast
+
+**7.✅** Parallel Summation
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+## Task 1️⃣: CPU Cache Levels & Policies
 A report covering CPU cache hierarchy (L1-L3), inclusion policies, and write operations.
 **Report:** `Task1_Cache_Levels.pdf`
 
-## Task 2: Matrix Traversal Performance
+## Task 2️⃣: Matrix Traversal Performance
 Comparing execution time between row-by-row (`row.c`) and column-by-column (`col.c`) matrix traversal without compiler optimization.
 - **Compile:** `gcc -O0 row.c -o row` and `gcc -O0 col.c -o col`
 - **Run & Measure:** `time ./row` and `time ./col`
 **Report:** `time_report.pdf`
 
-## Task 3: Loop Unrolling Technique
+## Task 3️⃣: Loop Unrolling Technique
 A report discussing the loop unrolling technique, its impact on execution performance, and Instruction-Level Parallelism (ILP).
 **Report:** `Task3_Loop Unrolling.pdf`
 
-## Task 4: Ring Communication
+## Task 4️⃣: Ring Communication
 Organized in a closed circular pipeline
 **Report:** `Task4_Ring_v1_v2`
 
-## The file All_about_Section5 contains all the MPI codes, covering everything from the basics up to Ring Communication
+-----------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+Rana Elmaghraby
