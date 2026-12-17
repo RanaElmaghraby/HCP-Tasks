@@ -16,7 +16,9 @@ This repository contains practical tasks for the HPC course.
 
 **6.✅** Broadcast
 
-**7.✅** Parallel Summation
+**7.✅** Parallel Summation Equal Process - 3 Versions
+
+**8.✅** Parallel Summation Unequal Process - 2 Versions
 
 -----------------------------------------------------------------------------------------------------------------------------
 
@@ -37,6 +39,11 @@ A report discussing the loop unrolling technique, its impact on execution perfor
 ## Task 4️⃣: Ring Communication
 Organized in a closed circular pipeline
 **Report:** `Task4_Ring_v1_v2`
+
+## Task 5️⃣: Unequal Parallel Sum
+Handles manually unequal data distribution among MPI processes.
+**Report:** Task5_Unequal_Parallel_Sum
+
 
 -----------------------------------------------------------------------------------------------------------------------------
 
